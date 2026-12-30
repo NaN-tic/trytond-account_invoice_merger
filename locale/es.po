@@ -86,3 +86,11 @@ msgstr "Cancelar"
 msgctxt "wizard_button:account.invoice.merge,start,merge:"
 msgid "Merge"
 msgstr "Fusionar"
+
+msgctxt "model:account.invoice.merge.start,string:"
+msgid "Account Invoice Merge Start"
+msgstr "Inicio fusión facturas"
+
+msgctxt "model:ir.message,text:msg_has_number"
+msgid "You can not merge the invoice \"%(invoice)s\" because has a number."
+msgstr "No puede fusionar la factura \"%(invoice)s\" porque ya tiene número."
